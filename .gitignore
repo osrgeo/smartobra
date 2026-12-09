@@ -1,0 +1,8 @@
+# executavel
+smartobra
+smartobra.exe
+*.o
+
+# dados gerados ao usar o programa (os exemplos ficam em exemplos/)
+/obra.txt
+/relatorio.txt

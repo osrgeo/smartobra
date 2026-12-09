@@ -1,0 +1,23 @@
+
+========== RELATORIO DA OBRA ==========
+Obra: Reforma do Galpao Industrial
+Dia atual: 8
+Atividades cadastradas: 4
+
+[ 1] Mobilizacao do canteiro      plan. 100.0% | real. 100.0% | CONCLUIDA
+[ 2] Demolicao de piso            plan. 100.0% | real.  60.0% | ATRASADA
+[ 3] Concretagem da base          plan.  33.3% | real.  10.0% | ATRASADA
+[ 4] Pintura geral                plan.   0.0% | real.   0.0% | NAO INICIADA
+
+Resumo por status:
+  CONCLUIDA     1
+  ADIANTADA     0
+  NO PRAZO      0
+  ATRASADA      2
+  NAO INICIADA  1
+
+Avanco fisico geral: planejado 52.6% | realizado 34.7%
+Atencao: 2 atividade(s) atrasada(s):
+  - Demolicao de piso (resp.: Joao)
+  - Concretagem da base (resp.: Maria)
+=======================================

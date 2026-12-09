@@ -1,0 +1,5 @@
+Reforma do Galpao Industrial
+1;3;4
+1;Mobilizacao do canteiro;Ana;1;3;0.0
+2;Demolicao de piso;Joao;3;5;0.0
+3;Concretagem da base;Maria;7;6;0.0
