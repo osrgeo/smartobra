@@ -4,7 +4,7 @@ Programa em C, de terminal, para acompanhar o andamento de uma obra: cadastra as
 
 Projeto da **P3 de Laboratório de Programação (UFMA)**, dezembro de 2026.
 
-📺 **Vídeo de apresentação:** [assista no YouTube](COLE_AQUI_O_LINK_DO_VIDEO)
+📺 **Vídeo de apresentação:** [assista no YouTube](https://youtu.be/B8YVrpXNy1k)
 
 ![Cronograma em Gantt no terminal](docs/gantt.png)
 
